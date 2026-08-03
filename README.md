@@ -47,7 +47,9 @@ Create a sheet named **`Calendar Events Data`** with these headers in Row 1:
 - Only rows without an existing Event ID are ever processed, so re-running is always safe.
 
 ## Link to the Script Copy
-[Script+Sheet](https://docs.google.com/spreadsheets/d/12UDJN6W-v6OIQnu09BXBl2JFRbEGABR-dw-_jOj_utQ/copy?usp=sharing)
+[Script+Sheet](https://docs.google.com/spreadsheets/d/12UDJN6W-v6OIQnu09BXBl2JFRbEGABR-dw-_jOj_utQ/copy?usp=sharing)  
+Note: Add your own copy of `GEMINI_API_KEY` through Project settings.
+
 
 ## Credits
 
