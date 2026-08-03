@@ -57,7 +57,7 @@ Originally based on a sheet → calendar sync script by [Peter Horner](https://w
 
 ## License
 
-Apache License 2.0 — see [LICENSE](./LICENSE).
+Apache License 2.0 — see [LICENSE](http://www.apache.org/licenses/LICENSE-2.0).
 
 # AI notice
 AI was used in creation of this project.
