@@ -58,3 +58,6 @@ Originally based on a sheet → calendar sync script by [Peter Horner](https://w
 ## License
 
 Apache License 2.0 — see [LICENSE](./LICENSE).
+
+# AI notice
+AI was used in creation of this project.
