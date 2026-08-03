@@ -27,13 +27,13 @@ Create a sheet named **`Calendar Events Data`** with these headers in Row 1:
 
 - **Approve** should be formatted as a checkbox column (Insert → Checkbox).
 - A linked Google Form should write raw submissions to a sheet named **`Form Responses 1`**, with the screenshot URL in Column B and raw text notes in Column C.
-![Alt text](./assets/2.jpg)
+![Google Sheets Sample Screenshot](./assets/2.jpg)
 
 ## Setup / Recreation Steps
 
 1. **Create the Google Sheet** with `Calendar Events Data` and `Form Responses 1` tabs as described above.
 2. **Create a Google Form** linked to write responses into `Form Responses 1` (a file-upload question for screenshots, a short-answer question for text notes).
-![Alt text](./assets/1.png)
+![Google Form Sample Screenshot](./assets/1.PNG)
 3. Open **Extensions → Apps Script** and copy in `Menu.gs`, `CalendarSync.gs`, `FormIntake.gs`, and `Mobile.gs` from this repo.
 4. **Add your Gemini API key**: Project Settings → Script Properties → add `GEMINI_API_KEY`.
 5. **Run `setupTriggers`** once manually from the Apps Script editor (function dropdown → select it → Run). This will prompt for Calendar authorization — accept it. This registers the installable `onEdit` trigger needed for mobile checkbox approval.
