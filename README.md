@@ -2,6 +2,8 @@
 
 Automate Google Calendar event creation from form-submitted screenshots/notes using Gemini AI extraction — mobile-friendly with checkbox approval workflow via Google Apps Script.
 
+📄 Read the full writeup: [Hashnode article](https://hira.hashnode.dev/from-screenshots-to-calendar-invites-building-a-mobile-friendly-ai-extraction-pipeline)
+
 ## How It Works
 
 1. User submits a Google Form with a screenshot and/or text notes describing an event.
